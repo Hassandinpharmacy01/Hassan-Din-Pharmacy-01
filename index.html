@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073b35">
+  <meta name="description" content="حسن دین فارمیسی — آپ کی صحت، ہماری ترجیح۔ رابطہ کریں اور معلومات حاصل کریں۔">
+  <title>حسن دین فارمیسی | Hasan Deen Pharmacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#073b35;--green2:#0c6658;--mint:#dff5ed;--gold:#e9b85c;--ink:#18332f;--muted:#647873;--paper:#f7fbf8;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Nastaliq Urdu",serif;line-height:2}
+    a{text-decoration:none;color:inherit}.latin{font-family:Inter, sans-serif;direction:ltr;unicode-bidi:embed}
+    .topbar{background:#052d29;color:#d8eee8;font:500 12px Inter,sans-serif;padding:9px 6%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:rgba(255,255,255,.94);position:sticky;top:0;z-index:10;box-shadow:0 5px 24px #092f2810;backdrop-filter:blur(12px)}
+    nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;color:var(--green)}
+    .logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,var(--green2),var(--green));display:grid;place-items:center;color:white;font:700 22px Inter;box-shadow:0 8px 20px #0c665833}
+    .links{display:flex;gap:25px;font-size:15px;color:#42615a}.links a:hover{color:var(--green2)}
+    .navbtn,.btn{background:var(--green2);color:white;padding:10px 20px;border-radius:30px;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s;border:0}
+    .navbtn:hover,.btn:hover{background:var(--green);transform:translateY(-2px)}
+    .hero{background:radial-gradient(circle at 15% 25%,#1b7766 0,transparent 32%),linear-gradient(125deg,#052e2a,#0a5147 62%,#0e6a59);color:white;overflow:hidden;position:relative}
+    .hero:after{content:"✚";position:absolute;left:8%;top:4%;font:200px Inter;color:#ffffff0c;transform:rotate(-12deg)}
+    .hero-inner{max-width:1160px;margin:auto;padding:85px 24px 92px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;position:relative;z-index:1}
+    .eyebrow{color:#f4ce82;font-size:14px;margin-bottom:12px}.hero h1{font-size:clamp(36px,5vw,62px);line-height:1.55;margin:0 0 18px;font-weight:700}.hero p{color:#d8eee8;font-size:17px;max-width:600px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.gold{background:var(--gold);color:#173b34}.btn.outline{background:transparent;border:1px solid #ffffff70}
+    .visual{min-height:300px;display:grid;place-items:center;position:relative}
+    .medical-card{width:min(100%,350px);height:300px;border-radius:32px;background:linear-gradient(145deg,#ffffff20,#ffffff08);border:1px solid #ffffff30;display:grid;place-items:center;box-shadow:0 25px 65px #001d1955;position:relative}
+    .cross{width:145px;height:145px;border-radius:38px;background:var(--mint);color:var(--green2);display:grid;place-items:center;font:100px Inter;font-weight:300;box-shadow:0 18px 50px #001b1740}
+    .float{position:absolute;background:white;color:var(--green);padding:10px 17px;border-radius:16px;box-shadow:0 12px 35px #001b1733;font-size:13px}.float.one{top:24px;right:-12px}.float.two{bottom:25px;left:-15px}
+    section{max-width:1160px;margin:auto;padding:76px 24px}.section-head{text-align:center;margin-bottom:38px}.section-head span{color:var(--green2);font-size:14px}.section-head h2{font-size:34px;color:var(--green);margin:4px 0 8px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;padding:27px;border-radius:22px;box-shadow:0 10px 35px #153e3210;border:1px solid #e8f0ec}.card-icon{width:52px;height:52px;border-radius:17px;background:var(--mint);display:grid;place-items:center;color:var(--green2);font:26px Inter;margin-bottom:15px}.card h3{margin:0 0 7px;color:var(--green);font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:#eaf6f0;border-radius:30px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about h2{font-size:31px;color:var(--green);margin:0 0 10px}.about p{color:#58716a;margin:0}.promise{background:white;border-radius:20px;padding:23px}.promise strong{display:block;color:var(--green);font-size:18px}.promise small{color:var(--muted)}
+    .contact{background:linear-gradient(135deg,#073b35,#0c6658);color:white;border-radius:30px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact h2{font-size:32px;margin:0 0 8px}.contact p{color:#d5e9e2;margin:0 0 20px}.person{background:#ffffff12;border:1px solid #ffffff25;border-radius:18px;padding:18px;margin:10px 0}.person b{display:block;font-size:18px}.person a{font:600 17px Inter;direction:ltr;display:inline-block;color:#f4ce82}.contact-note{font-size:13px;color:#d5e9e2}
+    footer{background:#052d29;color:#c6ddd6;text-align:center;padding:24px;font:12px Inter,sans-serif}
+    .wa{position:fixed;bottom:20px;left:20px;background:#1eaa65;color:#fff;border-radius:50px;padding:12px 17px;box-shadow:0 8px 24px #001b1740;font:600 13px Inter;z-index:20}
+    @media(max-width:800px){.links{display:none}.hero-inner{grid-template-columns:1fr;padding:60px 22px}.visual{min-height:250px}.medical-card{height:240px}.cards{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr}.about,.contact{padding:27px}.topbar{justify-content:center;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>آپ کی صحت، ہماری ترجیح</span><span class="latin">HASAN DEEN PHARMACY</span></div>
+  <header><nav>
+    <a class="brand" href="#home"><span class="logo">✚</span><span>حسن دین فارمیسی</span></a>
+    <div class="links"><a href="#home">ہوم</a><a href="#services">ہماری خدمات</a><a href="#about">ہمارے بارے میں</a><a href="#contact">رابطہ</a></div>
+    <a class="navbtn" href="#contact">رابطہ کریں</a>
+  </nav></header>
+  <main>
+    <div class="hero" id="home"><div class="hero-inner">
+      <div><div class="eyebrow">خوش آمدید — حسن دین فارمیسی</div>
+        <h1>صحت کا خیال،<br>اعتماد کے ساتھ۔</h1>
+        <p>حسن دین فارمیسی میں خوش آمدید۔ ادویات اور فارمیسی سے متعلق معلومات کے لیے ہماری ٹیم سے رابطہ کریں۔ ہم آپ کی رہنمائی کے لیے موجود ہیں۔</p>
+        <div class="hero-actions"><a class="btn gold" href="#contact">ہم سے رابطہ کریں ←</a><a class="btn outline" href="#services">مزید جانیں</a></div>
+      </div>
+      <div class="visual"><div class="medical-card"><div class="cross">✚</div><div class="float one">آپ کی صحت اہم ہے</div><div class="float two">خدمت • اعتماد • خیال</div></div></div>
+    </div></div>
+    <section id="services"><div class="section-head"><span>ہم آپ کے ساتھ ہیں</span><h2>ہماری خدمات</h2><p>فارمیسی سے متعلق معلومات اور رابطے کے لیے ہم سے بات کریں۔</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">✚</div><h3>فارمیسی رہنمائی</h3><p>ادویات سے متعلق دستیابی اور عمومی معلومات کے لیے ہماری ٹیم سے رابطہ کریں۔</p></article>
+        <article class="card"><div class="card-icon">♡</div><h3>صحت کا خیال</h3><p>ہم ذمہ دارانہ فارمیسی سروس اور صارفین کی بہتر رہنمائی کو اہمیت دیتے ہیں۔</p></article>
+        <article class="card"><div class="card-icon">☎</div><h3>آسان رابطہ</h3><p>اپنے سوالات اور معلومات کے لیے نیچے دیے گئے نمبرز پر رابطہ کریں۔</p></article>
+      </div>
+    </section>
+    <section id="about"><div class="about">
+      <div><span class="eyebrow">ہمارا تعارف</span><h2>حسن دین فارمیسی</h2><p>ہماری کوشش ہے کہ آپ کو فارمیسی سے متعلق معلومات اور رابطے کا ایک آسان ذریعہ فراہم کیا جائے۔ کسی بھی دوا کے استعمال سے پہلے مستند ڈاکٹر یا فارماسسٹ کے مشورے پر عمل کریں۔</p></div>
+      <div class="promise"><strong>آپ کا اعتماد، ہماری ذمہ داری</strong><small>درست معلومات، ذمہ دارانہ رہنمائی اور بہتر خدمت ہمارا عزم ہے۔</small></div>
+    </div></section>
+    <section id="contact"><div class="contact">
+      <div><h2>ہم سے رابطہ کریں</h2><p>کسی بھی معلومات یا سوال کے لیے ہمارے پروپرائٹرز سے رابطہ کریں۔</p><div class="contact-note">فون کرنے کے لیے نمبر پر ٹیپ کریں۔</div></div>
+      <div>
+        <div class="person"><b>Mohsin Ali</b><a href="tel:+923046312553">0304 6312553</a></div>
+        <div class="person"><b>Muzammil Ali (Muzammil Boota)</b><a href="tel:+923244242687">0324 4242687</a></div>
+        <div class="contact-note">Proprietors — Hasan Deen Pharmacy</div>
+      </div>
+    </div></section>
+  </main>
+  <footer>© <span id="year"></span> Hasan Deen Pharmacy. All rights reserved.</footer>
+  <a class="wa" href="https://wa.me/923046312553" target="_blank" rel="noopener">WhatsApp</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
